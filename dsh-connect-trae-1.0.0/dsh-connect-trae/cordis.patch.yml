@@ -1,0 +1,5 @@
+# Register the DSH Connect TRAE provider without changing the profile's default
+# model. No extra config is needed: the channel is chosen at login time.
+- insert:
+    - id: dsh-connect-trae
+      name: dsh-connect-trae
