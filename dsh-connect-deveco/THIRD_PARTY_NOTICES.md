@@ -1,0 +1,1 @@
+DevEco transport adapted from wenyinos/opencode-deveco 1.5.3, Apache-2.0 (see LICENSE). This adapter is not endorsed by Huawei or DeepSeek. Vendored undici: MIT, see lib/runtime/undici/LICENSE. Changes: DSH lifecycle and renderer, protected loopback and isolated storage.

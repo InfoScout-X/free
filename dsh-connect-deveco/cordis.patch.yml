@@ -1,0 +1,4 @@
+# Register a separate provider without changing the default model.
+- insert:
+    - id: dsh-connect-deveco
+      name: dsh-connect-deveco
